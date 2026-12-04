@@ -1,8 +1,47 @@
-@import "tailwindcss";
+@import "tailwindcss" source("../");
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+
+@source "../components/sites/accordee/catalog/utilities.txt";
+
+@theme inline {
+  --color-appBg: var(--ac-bg);
+  --color-sidebarBg: var(--ac-sidebar);
+  --color-sidebarActive: var(--ac-active);
+  --color-panelBg: var(--ac-hover);
+  --color-textPrimary: var(--ac-text);
+  --color-textSecondary: var(--ac-secondary);
+  --color-textMuted: var(--ac-muted);
+  --color-textSubtle: var(--ac-secondary);
+  --color-borderDark: var(--ac-border);
+  --color-kbdBg: #e5e7eb;
+  --color-highlight: #3b82f6;
+  --color-brand: var(--ac-text);
+  --color-brandFg: var(--ac-bg);
+  --color-brandText: var(--ac-text);
+  --color-brandSoft: var(--ac-hover);
+  --font-inter: "Accordee Inter", system-ui, sans-serif;
+  --font-serif: "Accordee Hedvig", Georgia, serif;
+  --text-micro: 10px;
+  --text-tiny: 11px;
+  --text-caption: 12px;
+  --text-label: 13px;
+  --text-body: 14px;
+  --text-title: 16px;
+  --text-heading-sm: 18px;
+  --text-heading: 20px;
+  --text-display-sm: 26px;
+  --text-display: 30px;
+  --spacing-control: 28px;
+  --spacing-control-lg: 32px;
+  --spacing-hairline: .5px;
+  --spacing-button: 30px;
+  --spacing-toolbar: 44px;
+  --spacing-tabbar: 48px;
+  --ease-smooth: cubic-bezier(.16,1,.3,1);
+}
 
 @theme inline {
   --color-background: var(--background);
@@ -40,6 +79,9 @@
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
   --radius-sm: calc(var(--radius) * 0.6);
+  --radius-chip: 4px;
+  --radius-panel: 12px;
+  --radius-popover: 10px;
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
